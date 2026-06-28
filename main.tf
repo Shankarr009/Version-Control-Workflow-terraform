@@ -1,8 +1,8 @@
 terraform {
   cloud {
-    organization = ""
+    organization = "Vesper"
     workspaces {
-      name = ""
+      name = "Version-Control-Workflow-terraform"
     }
   }
 }
