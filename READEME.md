@@ -71,7 +71,7 @@ terraform {
     organization = "Vesper"
 
     workspaces {
-      name = "CLI-Test"
+      name = "vcs-Test"
     }
   }
 }
